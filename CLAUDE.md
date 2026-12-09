@@ -40,7 +40,8 @@ de outro projeto: o usuário instala o plugin e chama os comandos no projeto que
 - **Nunca commitar ou fazer push sem pedido explícito.**
 - Release (quando pedido): versão em `.claude-plugin/plugin.json`, entrada no `CHANGELOG.md`, seção
   "Versões" da documentação (`pudim-landingpage/public/docs.html#versoes`), tag `vX.Y.Z` e release
-  no GitHub.
+  no GitHub. A landing é outro repositório (`vieiraes/pudim-landingpage`, privado: divulgação, não
+  produto), então a release tem commit e push nos dois.
 - Nomes de variáveis em inglês; textos, comentários e docs em PT-BR.
 - Visual: toda saída para pessoa usa `scripts/ui.mjs` (paleta caramelo/âmbar/ouro, barras, setas,
   árvore; cor só em terminal). A resposta de cada comando abre com o `scripts/painel.mjs`, colado
