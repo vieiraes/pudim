@@ -130,9 +130,8 @@ segurança e desempenho, e o projeto fictício `exemplos/banco-digital/` para va
 
 ## [0.4.0] - 2026-10-18
 
-O Pudim deixa de ser um framework de desenvolvimento guiado por especificação e vira o
-**primeiro framework de testes feito por QA, para QA**: um plugin do Claude Code para QA e
-SDET, em português do Brasil, que entra num projeto JavaScript/TypeScript que já existe.
+O Pudim deixa de ser um framework de desenvolvimento guiado por especificação e vira um
+**plugin do Claude Code para QA e SDET**, feito por QA, para QA, em português do Brasil, que entra num projeto JavaScript/TypeScript que já existe.
 
 ### Adicionado
 - `/pudim:cobertura`: mede a cobertura unitária (Jest ou Vitest) com **todos os arquivos de

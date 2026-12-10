@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "pudim",
-  "description": "Pudim: feito por QA, para QA. O primeiro plugin especialista para QA e SDET em português do Brasil.",
+  "description": "Pudim: feito por QA, para QA. Um plugin especialista para QA e SDET em português do Brasil.",
   "owner": {
     "name": "Bruno Vieira",
     "url": "https://github.com/vieiraes"

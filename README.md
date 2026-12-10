@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Feito por QA, para QA.</strong><br/>
-  O primeiro plugin especialista para QA e SDET em português do Brasil.
+  Um plugin especialista para QA e SDET em português do Brasil.
 </p>
 
 <p align="center">
